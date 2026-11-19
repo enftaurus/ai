@@ -1,0 +1,46 @@
+X moves:
+   |   |  
+   |   |  
+   |   | X
+
+O moves:
+   |   |  
+   | O |  
+   |   | X
+
+X moves:
+   |   |  
+   | O |  
+   | X | X
+
+O moves:
+   |   |  
+   | O |  
+ O | X | X
+
+X moves:
+   |   | X
+   | O |  
+ O | X | X
+
+O moves:
+   |   | X
+   | O | O
+ O | X | X
+
+X moves:
+   |   | X
+ X | O | O
+ O | X | X
+
+O moves:
+ O |   | X
+ X | O | O
+ O | X | X
+
+X moves:
+ O | X | X
+ X | O | O
+ O | X | X
+
+Result: Draw
