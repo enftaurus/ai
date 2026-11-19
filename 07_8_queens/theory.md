@@ -19,11 +19,18 @@ Queen at `(r, c)` is safe if for every earlier row `i`:
 
 ## How to run
 ```
-pip install matplotlib
 python eight_queens.py
 ```
 
 ## Output
-Prints the board with `Q` and saves `queens_board.png`.
-
-![Board](queens_board.png)
+```
+Solution: [0, 4, 7, 5, 2, 6, 1, 3]
+Q * * * * * * *
+* * * * Q * * *
+* * * * * * * Q
+* * * * * Q * *
+* * Q * * * * *
+* * * * * * Q *
+* Q * * * * * *
+* * * Q * * * *
+```

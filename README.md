@@ -10,10 +10,10 @@
 | 6 | 8-Puzzle Problem | [06_8_puzzle](06_8_puzzle) |
 | 7 | 8 Queens using Backtracking | [07_8_queens](07_8_queens) |
 
-Each folder has the code, `theory.md`, `output.txt`, and graphs/images where applicable.
+Each folder has the code, `theory.md`, `output.txt`, and a graph for the genetic algorithm.
 
 ## Setup
 ```
-pip install matplotlib
+pip install matplotlib   # only for genetic algorithm
 ```
 Run any program from inside its folder: `python <file>.py`
