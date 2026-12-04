@@ -1,0 +1,37 @@
+Step 0: start
+4 1 3
+7 2 6
+_ 5 8
+
+Step 1: move blank Up
+4 1 3
+_ 2 6
+7 5 8
+
+Step 2: move blank Up
+_ 1 3
+4 2 6
+7 5 8
+
+Step 3: move blank Right
+1 _ 3
+4 2 6
+7 5 8
+
+Step 4: move blank Down
+1 2 3
+4 _ 6
+7 5 8
+
+Step 5: move blank Down
+1 2 3
+4 5 6
+7 _ 8
+
+Step 6: move blank Right
+1 2 3
+4 5 6
+7 8 _
+
+Optimal sequence of moves: Up -> Up -> Right -> Down -> Down -> Right
+Solved in 6 moves (optimal, A* with Manhattan distance)

@@ -1,0 +1,77 @@
+--- Run 1: input [0, 4, 7, 5, 2, 6, 1, 3]
+Enter a population of 8 positions (e.g. 0 4 7 5 2 6 1 3) or press Enter: 
+Initial population of 10
+[0, 4, 7, 5, 2, 6, 1, 3] fitness = 28
+[6, 6, 0, 3, 5, 5, 3, 3] fitness = 19
+[2, 4, 2, 6, 6, 4, 3, 1] fitness = 20
+[4, 2, 6, 2, 7, 0, 2, 0] fitness = 21
+[2, 5, 4, 7, 2, 1, 7, 1] fitness = 17
+[6, 0, 2, 2, 6, 3, 7, 1] fitness = 24
+[2, 2, 4, 7, 5, 6, 7, 0] fitness = 19
+[4, 0, 5, 1, 5, 3, 1, 6] fitness = 22
+[5, 3, 3, 6, 5, 0, 7, 5] fitness = 17
+[0, 2, 4, 7, 7, 6, 2, 2] fitness = 22
+
+Generation 0: best [0, 4, 7, 5, 2, 6, 1, 3] fitness = 28
+
+Solution found in generation 0
+Positions: [0, 4, 7, 5, 2, 6, 1, 3]  Fitness score: 28
+Q . . . . . . .
+. . . . Q . . .
+. . . . . . . Q
+. . . . . Q . .
+. . Q . . . . .
+. . . . . . Q .
+. Q . . . . . .
+. . . Q . . . .
+Graph saved as fitness_graph.png
+
+--- Run 2: press Enter (random population of 10)
+Enter a population of 8 positions (e.g. 0 4 7 5 2 6 1 3) or press Enter: 
+Initial population of 10
+[2, 6, 0, 7, 3, 5, 4, 4] fitness = 21
+[7, 5, 4, 0, 7, 0, 0, 5] fitness = 20
+[4, 6, 2, 7, 1, 3, 2, 1] fitness = 21
+[2, 4, 6, 6, 0, 5, 6, 2] fitness = 21
+[1, 3, 0, 4, 7, 0, 1, 6] fitness = 23
+[4, 4, 6, 3, 2, 1, 7, 1] fitness = 21
+[2, 5, 4, 3, 5, 2, 4, 3] fitness = 19
+[7, 4, 6, 1, 7, 3, 6, 3] fitness = 22
+[4, 1, 2, 5, 0, 4, 7, 0] fitness = 22
+[2, 3, 0, 5, 7, 6, 4, 6] fitness = 21
+
+Generation 0: best [1, 3, 0, 4, 7, 0, 1, 6] fitness = 23
+Generation 200: best [1, 3, 6, 2, 7, 2, 0, 5] fitness = 27
+Generation 357: stuck at 27, generating a new population of 10
+Generation 400: best [6, 4, 0, 1, 3, 7, 2, 7] fitness = 26
+Generation 600: best [6, 4, 7, 1, 3, 5, 2, 0] fitness = 27
+Generation 709: stuck at 27, generating a new population of 10
+Generation 800: best [0, 6, 4, 2, 7, 1, 3, 5] fitness = 27
+Generation 944: stuck at 27, generating a new population of 10
+Generation 1000: best [7, 1, 6, 2, 5, 0, 4, 3] fitness = 26
+Generation 1200: best [7, 1, 6, 6, 2, 0, 5, 3] fitness = 27
+Generation 1215: stuck at 27, generating a new population of 10
+Generation 1400: best [3, 6, 0, 5, 1, 4, 2, 7] fitness = 27
+Generation 1467: stuck at 27, generating a new population of 10
+Generation 1600: best [2, 5, 7, 4, 1, 3, 5, 7] fitness = 26
+Generation 1800: best [2, 5, 7, 4, 1, 3, 6, 3] fitness = 27
+Generation 1804: stuck at 27, generating a new population of 10
+Generation 2000: best [6, 4, 1, 3, 0, 2, 7, 5] fitness = 27
+Generation 2057: stuck at 27, generating a new population of 10
+Generation 2200: best [2, 2, 5, 7, 1, 3, 0, 6] fitness = 27
+Generation 2281: stuck at 27, generating a new population of 10
+Generation 2400: best [2, 5, 1, 6, 0, 3, 1, 7] fitness = 27
+Generation 2484: stuck at 27, generating a new population of 10
+Generation 2528: best [4, 6, 1, 5, 2, 0, 7, 3] fitness = 28
+
+Solution found in generation 2528
+Positions: [4, 6, 1, 5, 2, 0, 7, 3]  Fitness score: 28
+. . . . Q . . .
+. . . . . . Q .
+. Q . . . . . .
+. . . . . Q . .
+. . Q . . . . .
+Q . . . . . . .
+. . . . . . . Q
+. . . Q . . . .
+Graph saved as fitness_graph.png

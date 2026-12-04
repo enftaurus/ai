@@ -1,0 +1,15 @@
+Training perceptron for OR gate (learning rate = 0.1)
+Epoch 1: w1=0.0, w2=0.1, bias=0.0, errors=2
+Epoch 2: w1=0.1, w2=0.1, bias=0.0, errors=2
+Epoch 3: w1=0.1, w2=0.1, bias=-0.1, errors=1
+Epoch 4: w1=0.1, w2=0.1, bias=-0.1, errors=0
+
+Final weights: w1=0.1, w2=0.1, bias=-0.1
+
+x1 x2 | target predicted
+ 0  0 |   0       0
+ 0  1 |   1       1
+ 1  0 |   1       1
+ 1  1 |   1       1
+
+Network diagram saved as perceptron_network.png

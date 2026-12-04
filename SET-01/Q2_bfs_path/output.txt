@@ -1,0 +1,5 @@
+Graph: {'A': ['B', 'C'], 'B': ['D', 'E'], 'C': ['F', 'G'], 'D': [], 'E': ['H'], 'F': [], 'G': ['I'], 'H': [], 'I': []}
+Start = A, Goal = I
+BFS visit order: A -> B -> C -> D -> E -> F -> G -> H -> I
+Path from start to goal: A -> C -> G -> I
+Path cost (edges): 3

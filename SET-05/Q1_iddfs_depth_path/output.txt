@@ -1,0 +1,7 @@
+Start = A, Goal = I
+Depth 0: visited A
+Depth 1: visited A B C
+Depth 2: visited A B D E C F G
+Depth 3: visited A B D E H C F G I
+Goal found at depth: 3
+Path: A -> C -> G -> I

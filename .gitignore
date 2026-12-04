@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# downloaded by the CNN program
+data/
+*.pth
+prediction.png

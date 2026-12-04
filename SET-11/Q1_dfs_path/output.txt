@@ -1,0 +1,4 @@
+Graph: {'A': ['B', 'C'], 'B': ['D', 'E'], 'C': ['F', 'G'], 'D': [], 'E': ['H'], 'F': [], 'G': ['I'], 'H': [], 'I': []}
+Start = A, Goal = I
+DFS visit order: A -> B -> D -> E -> H -> C -> F -> G -> I
+Path from start to goal: A -> C -> G -> I

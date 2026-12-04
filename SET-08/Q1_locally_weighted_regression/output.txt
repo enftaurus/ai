@@ -1,0 +1,10 @@
+Dataset: tips.csv  (x = total_bill, y = tip), 244 rows
+
+Predictions with tau = 5:
+total_bill = 10 -> predicted tip = 1.87
+total_bill = 20 -> predicted tip = 3.13
+total_bill = 30 -> predicted tip = 3.98
+total_bill = 40 -> predicted tip = 4.58
+total_bill = 50 -> predicted tip = 7.86
+
+Plot saved as lwr.png

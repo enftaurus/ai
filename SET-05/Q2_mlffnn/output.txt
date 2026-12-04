@@ -1,0 +1,19 @@
+Epoch 0: loss = 0.2497
+Epoch 1000: loss = 0.0172
+Epoch 2000: loss = 0.0028
+Epoch 3000: loss = 0.0014
+Epoch 4000: loss = 0.0009
+Epoch 5000: loss = 0.0007
+Epoch 6000: loss = 0.0005
+Epoch 7000: loss = 0.0004
+Epoch 8000: loss = 0.0004
+Epoch 9000: loss = 0.0003
+Final loss: 0.0003
+
+x1 x2 | target  output  predicted
+ 0  0 |   0     0.015     0
+ 0  1 |   1     0.981     1
+ 1  0 |   1     0.988     1
+ 1  1 |   0     0.020     0
+
+Plots saved as mlffnn.png

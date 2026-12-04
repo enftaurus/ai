@@ -1,0 +1,62 @@
+k = 3, training samples = 105, test samples = 45
+
+Actual        Predicted     Result
+versicolor    versicolor    Correct
+setosa        setosa        Correct
+virginica     virginica     Correct
+versicolor    versicolor    Correct
+versicolor    versicolor    Correct
+setosa        setosa        Correct
+versicolor    versicolor    Correct
+virginica     virginica     Correct
+versicolor    versicolor    Correct
+versicolor    versicolor    Correct
+virginica     virginica     Correct
+setosa        setosa        Correct
+setosa        setosa        Correct
+setosa        setosa        Correct
+setosa        setosa        Correct
+versicolor    versicolor    Correct
+virginica     virginica     Correct
+versicolor    versicolor    Correct
+versicolor    versicolor    Correct
+virginica     virginica     Correct
+setosa        setosa        Correct
+virginica     virginica     Correct
+setosa        setosa        Correct
+virginica     virginica     Correct
+virginica     virginica     Correct
+virginica     virginica     Correct
+virginica     virginica     Correct
+virginica     virginica     Correct
+setosa        setosa        Correct
+setosa        setosa        Correct
+setosa        setosa        Correct
+setosa        setosa        Correct
+versicolor    versicolor    Correct
+setosa        setosa        Correct
+setosa        setosa        Correct
+virginica     virginica     Correct
+versicolor    versicolor    Correct
+setosa        setosa        Correct
+setosa        setosa        Correct
+setosa        setosa        Correct
+virginica     virginica     Correct
+versicolor    versicolor    Correct
+versicolor    versicolor    Correct
+setosa        setosa        Correct
+setosa        setosa        Correct
+
+Accuracy: 1.0000
+
+              precision    recall  f1-score   support
+
+      setosa       1.00      1.00      1.00        19
+  versicolor       1.00      1.00      1.00        13
+   virginica       1.00      1.00      1.00        13
+
+    accuracy                           1.00        45
+   macro avg       1.00      1.00      1.00        45
+weighted avg       1.00      1.00      1.00        45
+
+Plots saved as knn_iris.png
